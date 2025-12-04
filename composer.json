@@ -1,0 +1,15 @@
+{
+  "name": "hubleto/ip-info-test",
+  "description": "IP Info Test - Custom Hubleto App for IP Geolocation Lookup",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["hubleto", "ip-lookup", "geolocation"],
+  "autoload": {
+    "psr-4": {
+      "Hubleto\\App\\Custom\\IpInfoTest\\": ""
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}

@@ -1,0 +1,13 @@
+namespace: Hubleto\App\Custom\IpInfoTest
+appType: custom
+sidebarGroup: tools
+rootUrlSlug: ip-info-test
+name: IP Info Test
+icon: fas fa-globe
+author:
+  company: "Interview Task"
+highlight: IP geolocation lookup and favorites management
+tags:
+  - ip-lookup
+  - geolocation
+  - tools
